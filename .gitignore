@@ -9,3 +9,19 @@ __pycache__/
 .DS_Store
 powerbi/data/
 *.pbix.bak
+
+# Editor / OS
+.idea/
+.vscode/
+*.iml
+# Secrets
+.env
+.env.*
+!.env.example
+# Python
+*.pyc
+.venv/
+venv/
+.coverage
+coverage.xml
+htmlcov/

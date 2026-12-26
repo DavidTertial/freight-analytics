@@ -1,6 +1,6 @@
 # Freight Analytics Platform
 
-![tests](https://github.com/DavidTertial/CoopProject/actions/workflows/freight-analytics.yml/badge.svg)
+![tests](https://github.com/DavidTertial/freight-analytics/actions/workflows/ci.yml/badge.svg)
 
 An end-to-end data engineering + analytics project modelled on the work of a transportation & logistics IT Data & Analytics team: raw shipment feed → cleaned, validated warehouse → **star-schema data model + Power BI (DAX)** → SQL analytics → ML delay risk → interactive BI dashboard.
 
@@ -9,6 +9,9 @@ An end-to-end data engineering + analytics project modelled on the work of a tra
 > All data is synthetic. Built as a portfolio project for data & analytics co-op roles in transportation/logistics.
 
 ---
+
+<!-- TODO: add a dashboard screenshot -->
+![Dashboard](docs/dashboard.png)
 
 ## Highlights
 
